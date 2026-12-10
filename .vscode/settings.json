@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "d:\\Java_library\\mysql-connector-j-26.10.0\\mysql-connector-j-26.10.0\\mysql-connector-j-26.10.0.jar"
+    ]
+}
